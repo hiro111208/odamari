@@ -25,6 +25,20 @@ docker compose up web-client
 
 Open http://localhost:5173. The mock API (`swagger-api`) is expected at http://localhost:8003 — start it with `docker compose up swagger-api` or `docker compose up`.
 
+### Tests
+
+On the host:
+
+```bash
+cd web-client && npm run test:run
+```
+
+Inside Docker (after `web-client` is running, or run a one-off install if `vitest` is missing):
+
+```bash
+docker compose exec web-client npm run test:run
+```
+
 ### Production image (static build + nginx)
 
 ```bash
