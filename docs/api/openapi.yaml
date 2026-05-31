@@ -1,0 +1,36 @@
+openapi: 3.0.0
+info:
+  title: "ODAMARI API"
+  version: "1.0.0"
+  description: "API for the ODAMARI project"
+paths:
+  /jokes:
+    get:
+      summary: "Get a random joke"
+      responses:
+        "200":
+          description: "Successfully retrieved a random joke"
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  joke:
+                    type: string
+                    description: "The random joke"
+                example:
+                  joke: "Why did the chicken cross the road? To get to the other side."
+        "400":
+          description: "Bad request"
+        "500":
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  error:
+                    type: string
+                    description: "The error message"
+                example:
+                  error: "Internal server error"

@@ -1,0 +1,20 @@
+{
+  "description": "Iconify packs for Mermaid architecture-beta diagrams. See https://mermaid.ai/open-source/config/icons.html",
+  "packs": [
+    {
+      "name": "mdi",
+      "cdn": "https://unpkg.com/@iconify-json/mdi@1/icons.json",
+      "note": "Pre-registered in VS Code Markdown Preview Mermaid Support (bierner.markdown-mermaid)"
+    },
+    {
+      "name": "logos",
+      "cdn": "https://unpkg.com/@iconify-json/logos@1/icons.json",
+      "note": "Pre-registered in VS Code Markdown Preview Mermaid Support"
+    },
+    {
+      "name": "fa6-solid",
+      "cdn": "https://unpkg.com/@iconify-json/fa6-solid@1/icons.json",
+      "note": "Load with docs/mermaid/register-icon-packs.js (e.g. Markdown Preview Enhanced)"
+    }
+  ]
+}
